@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# Virtual environments
+.venv/
+venv/
+
+# Excel source data
+*.xlsx
+*.xls
+*.csv
+
+# Database files
+*.bak
+*.mdf
+*.ldf
+
+# Environment variables and secrets
+.env
+
+# System files
+.DS_Store
+Thumbs.db
