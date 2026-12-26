@@ -20,3 +20,9 @@ SQL Server – `ZAYORA_UAE_DB`
 - DAX
 
 **Note:** This project uses simulated e-commerce data for portfolio and educational purposes.
+
+## Dashboard Preview
+
+### Executive Overview
+
+![Executive Overview](Screenshots/Executive_Overview.png.png)
