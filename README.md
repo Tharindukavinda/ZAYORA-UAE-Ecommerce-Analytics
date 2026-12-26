@@ -60,6 +60,11 @@ ZAYORA-UAE-Ecommerce-Analytics/
 - Analyze customer distribution across UAE Emirates.
 - Monitor delivery performance.
 
+
 ## Disclaimer
 
 All datasets used in this project are simulated and created for educational and portfolio demonstration purposes. This project is not affiliated with or endorsed by Noon or any commercial e-commerce organization.
+
+**Note:** This Power BI report connects to a local SQL Server
+instance. Update the data source settings to match your
+SQL Server environment before refreshing the report.
