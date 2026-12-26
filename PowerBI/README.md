@@ -23,6 +23,11 @@ SQL Server – `ZAYORA_UAE_DB`
 
 ## Dashboard Preview
 
-### Executive Overview
-
+### 1. Executive Overview
 ![Executive Overview](Screenshots/Executive_Overview.png.png)
+
+### 2. Sales Analysis
+![Sales Analysis](Screenshots/Sales_Analysis.png.png)
+
+### 3. Customer Analysis
+![Customer Analysis](Screenshots/Customer_Analysis.png.png)
